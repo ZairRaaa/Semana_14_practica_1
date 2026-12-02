@@ -1,0 +1,13 @@
+.git
+.gitignore
+.env
+.env.*
+.venv/
+venv/
+**/__pycache__/
+**/*.py[cod]
+db.sqlite3
+db.sqlite3-*
+evidencias/
+Guia_Practica_Semana_14.pdf
+Guia_Practica_Semana_14*.docx
